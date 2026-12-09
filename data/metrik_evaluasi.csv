@@ -1,0 +1,6 @@
+Model,Accuracy,Balanced Acc,Precision,Recall,F1,ROC-AUC,PR-AUC
+Dummy (selalu tidak hujan),0.6478,0.5,0.0,0.0,0.0,,
+Persistensi (besok = hari ini),0.5461,0.5027,0.3557,0.3557,0.3557,,
+Logistic Regression (baseline),0.6548,0.5499,0.5273,0.1946,0.2843,0.5753,0.4393
+Random Forest (utama),0.6478,0.5352,0.5,0.1544,0.2359,0.638,0.4731
+Random Forest diregularisasi,0.6217,0.5702,0.4574,0.396,0.4245,0.5947,0.4199

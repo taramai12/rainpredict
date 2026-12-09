@@ -1,0 +1,38 @@
+{
+  "kolom": [
+    "Tn",
+    "Tx",
+    "Tavg",
+    "Rentang_suhu",
+    "RR_log",
+    "RR_kemarin",
+    "Bulan_1",
+    "Bulan_2",
+    "Bulan_3",
+    "Stasiun_Stasiun Klimatologi Bogor",
+    "Stasiun_Stasiun Klimatologi Mempawah",
+    "Stasiun_Stasiun Meteorologi Cilacap",
+    "Stasiun_Stasiun Meteorologi Maritim Tanjung Mas",
+    "Stasiun_Stasiun Meteorologi Nangapinoh"
+  ],
+  "kolom_num": [
+    "Tn",
+    "Tx",
+    "Tavg",
+    "Rentang_suhu",
+    "RR_log",
+    "RR_kemarin"
+  ],
+  "stasiun": [
+    "Stasiun Klimatologi Bogor",
+    "Stasiun Klimatologi Mempawah",
+    "Stasiun Meteorologi Cilacap",
+    "Stasiun Meteorologi Maritim Tanjung Mas",
+    "Stasiun Meteorologi Nangapinoh"
+  ],
+  "bulan": [
+    1,
+    2,
+    3
+  ]
+}
